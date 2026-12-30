@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const TARGET = new Date('2027-01-01T00:00:00+05:30').getTime(); //Date.now() + 10000; //
+const TARGET = Date.now() + 10000; //new Date('2027-01-01T00:00:00+05:30').getTime(); //
 const pad = (n) => String(n).padStart(2, "0");
 function getTimeLeft() {
   const diff = Math.max(0, TARGET - Date.now());
@@ -251,9 +251,7 @@ function App() {
                 </div>
               ))}
             </div>
-            <div className="date-line">
-              31 DECEMBER 2026 <span>✦</span> INDIA STANDARD TIME
-            </div>
+         
             <button className="surprise-button" onClick={surprise}>
               <Sparkles size={17} />
               {opened ? "REVISIT YOUR LETTER" : "OPEN YOUR NEW YEAR SURPRISE"}
