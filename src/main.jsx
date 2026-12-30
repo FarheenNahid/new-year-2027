@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const TARGET = Date.now() + 10000; //new Date('2027-01-01T00:00:00+05:30').getTime(); //
+const TARGET = new Date('2027-01-01T00:00:00+05:30').getTime(); 
 const pad = (n) => String(n).padStart(2, "0");
 function getTimeLeft() {
   const diff = Math.max(0, TARGET - Date.now());
